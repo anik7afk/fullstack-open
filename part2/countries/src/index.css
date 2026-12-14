@@ -1,0 +1,33 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0 auto;
+  max-width: 640px;
+  padding: 16px;
+  color: #222;
+}
+
+input {
+  padding: 4px 6px;
+}
+
+.country-list {
+  list-style: none;
+  padding: 0;
+}
+
+.country-list li {
+  padding: 2px 0;
+}
+
+.flag {
+  width: 160px;
+  border: 1px solid #ddd;
+}
+
+.muted {
+  color: #666;
+}
+
+.error {
+  color: #c62828;
+}
